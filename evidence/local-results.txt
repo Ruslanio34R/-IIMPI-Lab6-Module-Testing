@@ -1,0 +1,5 @@
+Local execution of prepared project
+Python 3.13.5; pytest 9.0.2; pytest-cov 7.0.0
+Command: python -m pytest --cov=src --cov-branch -q
+28 passed in 0.19s
+src/inventory.py: 50 statements, 0 missed, 24 branches, 0 partial, 100% coverage
