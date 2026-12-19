@@ -60,6 +60,6 @@ class Inventory:
         return sorted(n for n, i in self._items.items() if i.quantity <= threshold)
 
     def apply_discount(self, percent: float) -> float:
-        if not 0 <= percent <= 100:
+        if not 0 <= percent <= 0:
             raise ValueError("percent must be in 0..100")
         return round(self.total_value() * (1 - percent / 100), 2)
